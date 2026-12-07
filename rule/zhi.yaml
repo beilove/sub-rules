@@ -15,6 +15,7 @@ payload:
   - DOMAIN,www.asusrouter.com
   - DOMAIN,cn-ms.galaxyappstore.com
   - DOMAIN,cat.cjy.me
+  - DOMAIN,aweme.snssdk.com
   - DOMAIN,rog-live-service.asus.com
   - DOMAIN,prod.rbg-services.com # 逃生
   - DOMAIN,dcg.microsoft.com # Windows手机连接
@@ -36,3 +37,4 @@ payload:
   - PROCESS-NAME,NarakaBladepoint.exe
   - PROCESS-NAME,com.huawei.work
   - PROCESS-NAME,NotesOfSoul-Win64-Shipping.exe
+  
